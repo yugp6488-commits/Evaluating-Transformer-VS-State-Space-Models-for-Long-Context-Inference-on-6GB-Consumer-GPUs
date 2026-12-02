@@ -619,7 +619,7 @@ Also provide a concise final summary containing:
 - Remaining limitations.
 - Whether the project is ready for IEEE paper analysis.
 
-## FINAL RULE
+
 
 Do not tell the researcher that the project is complete merely because the code has been edited or smoke tests have passed.
 
