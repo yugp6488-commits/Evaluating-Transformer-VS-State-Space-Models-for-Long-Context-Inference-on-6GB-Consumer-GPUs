@@ -7,7 +7,7 @@ bitsandbytes>=0.43.3
 sentencepiece
 safetensors
 huggingface_hub
-numpy<2
+numpy<2   
 pandas
 matplotlib
 tqdm
