@@ -10,8 +10,6 @@ VRAM, static weight memory, additional overhead, persistent state
 memory, latency, and throughput. OOM conditions are handled gracefully with
 strict garbage collection and tensor deallocation.
 
-Throughput Definition:
-    Throughput (tokens/sec) = (batch_size * sequence_length) / latency_sec
 
 Hardware Target:
     NVIDIA GeForce RTX 3050 Laptop GPU (6,144 MB GDDR6 dedicated VRAM)
