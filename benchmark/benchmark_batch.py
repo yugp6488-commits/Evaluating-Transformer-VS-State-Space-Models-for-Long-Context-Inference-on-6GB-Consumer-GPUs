@@ -51,9 +51,6 @@ from benchmark.system_monitor import (
     STRICT_VRAM_LIMIT_MB,
 )
 
-# ---------------------------------------------------------------------------
-# Enforce PyTorch allocator ceiling BEFORE any CUDA allocations
-# ---------------------------------------------------------------------------
 if torch.cuda.is_available():
     enforce_vram_ceiling(STRICT_VRAM_LIMIT_MB)
 
