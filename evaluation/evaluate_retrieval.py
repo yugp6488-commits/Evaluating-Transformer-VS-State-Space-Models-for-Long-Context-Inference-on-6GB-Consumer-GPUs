@@ -140,9 +140,7 @@ def sync_cuda() -> None:
         torch.cuda.synchronize()
 
 
-# ---------------------------------------------------------------------------
-# Exact Token-Length Prompt Builders Using Model's Own Tokenizer
-# ---------------------------------------------------------------------------
+
 def build_exact_token_prompt(
     tokenizer,
     task_name: str,
