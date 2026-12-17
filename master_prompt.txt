@@ -570,7 +570,6 @@ Keep the distinction between:
 - Limitations.
 - Uncompleted experiments.
 
----
 
 # SCIENTIFIC RESTRICTIONS
 
