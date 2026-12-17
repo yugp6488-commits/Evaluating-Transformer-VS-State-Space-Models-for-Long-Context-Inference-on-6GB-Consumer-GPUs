@@ -1,5 +1,5 @@
 #!/bin/bash
-# run_all.sh — Execute all IEEE benchmark phases sequentially in WSL2
+
 set -o pipefail
 export OMP_NUM_THREADS=4
 export MKL_NUM_THREADS=4
