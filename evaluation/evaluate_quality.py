@@ -129,9 +129,6 @@ def sync_cuda() -> None:
         torch.cuda.synchronize()
 
 
-# ---------------------------------------------------------------------------
-# Dataset Loading (Authentic PG-19 strictly required for full runs)
-# ---------------------------------------------------------------------------
 def load_evaluation_samples(
     max_samples: int = MAX_SAMPLES,
     allow_synthetic: bool = False,
