@@ -12,7 +12,7 @@ print(f"Total tokens: {len(input_ids)}")
 print(f"Total chars: {len(text)}")
 print(f"Total bytes: {len(text.encode('utf-8'))}")
 
-# Convert char offsets to byte offsets
+
 char_to_byte = [0] * (len(text) + 1)
 b_idx = 0
 for c_idx, ch in enumerate(text):
@@ -22,7 +22,7 @@ char_to_byte[len(text)] = b_idx
 
 print("Char to byte length:", len(char_to_byte), "Max byte:", char_to_byte[-1])
 
-# For each token, what is its byte span in the original text?
+
 token_byte_spans = []
 for i, (tok_id, (c_start, c_end)) in enumerate(zip(input_ids, offsets)):
     b_start = char_to_byte[c_start]
