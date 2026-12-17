@@ -158,7 +158,7 @@ def load_evaluation_samples(
         for item in dataset:
             text = item.get("text", "")
             if len(text) > 1000:
-                samples.append(text[:25000])  # Cap sample length for bounded memory
+                samples.append(text[:25000])  
                 if len(samples) >= max_samples:
                     break
         if samples:
