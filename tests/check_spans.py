@@ -9,7 +9,7 @@ def map_tokens_to_bytes(text, tok):
     tokens = enc.input_ids
     offsets = enc.offset_mapping
 
-    # Build char-to-byte index mapping
+   
     char_to_byte = [0] * (len(text) + 1)
     b_idx = 0
     for c_idx, ch in enumerate(text):
@@ -17,9 +17,7 @@ def map_tokens_to_bytes(text, tok):
         b_idx += len(ch.encode("utf-8"))
     char_to_byte[len(text)] = b_idx
 
-    # Convert char offsets to byte spans
-    # Note: When multiple tokens cover the same character (e.g. multibyte UTF-8 split),
-    # we need each byte in orig_bytes to be owned by exactly one token.
+
     token_byte_spans = []
     for s, e in offsets:
         token_byte_spans.append((char_to_byte[s], char_to_byte[e]))
@@ -35,6 +33,6 @@ test_texts = [
 for t in test_texts:
     orig_bytes, tokens, spans, offsets = map_tokens_to_bytes(t, tok)
     print(f"\nText: {repr(t[:40])} (total bytes: {len(orig_bytes)}, tokens: {len(tokens)})")
-    # Let's inspect spans
+
     for i, (tok_id, (bs, be), (cs, ce)) in enumerate(zip(tokens, spans, offsets)):
         print(f"  tok {i:2d} ({tok_id:5d}): char=({cs:2d},{ce:2d}) byte=({bs:2d},{be:2d}) text={repr(t[cs:ce])}")
