@@ -2,7 +2,7 @@ from transformers import AutoTokenizer
 
 tok = AutoTokenizer.from_pretrained("EleutherAI/pythia-410m")
 
-# Test an unusual character or byte sequence
+
 text = "Testing rare: 𠮷 (CJK Unified Ideographs Extension B, U+20BB7, 4 bytes)"
 enc = tok(text, return_offsets_mapping=True)
 
