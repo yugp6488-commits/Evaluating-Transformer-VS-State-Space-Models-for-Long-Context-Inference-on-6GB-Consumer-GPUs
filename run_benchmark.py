@@ -331,7 +331,6 @@ def main():
 
     all_results = []
 
-    # 1. TEST TRANSFORMER (PYTHIA)
     pythia_rows = run_model("Pythia-410M", "EleutherAI/pythia-410m", is_mamba=False, seq_lengths=seq_lengths, repeats=repeats)
     all_results.extend(pythia_rows)
 
