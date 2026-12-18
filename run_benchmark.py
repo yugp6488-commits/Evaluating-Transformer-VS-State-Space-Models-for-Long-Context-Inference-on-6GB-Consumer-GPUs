@@ -62,17 +62,16 @@ CSV_HEADER = [
     "Model",
     "Batch",
     "Sequence_Length",
-    "Peak_Allocated_MB",      # PyTorch caching allocator peak (max_memory_allocated)
-    "Peak_Reserved_MB",       # PyTorch allocator pool peak (max_memory_reserved)
-    "Peak_minus_Weights_MB",  # Peak allocated minus static weight memory
-    "State_VRAM_MB",          # Allocated-memory delta of cache without logits
-    "State_Logical_MB",       # sum(numel * element_size) of cache tensors
-    "Latency_sec",            # Mean prefill latency in seconds
-    "Latency_std_sec",        # Standard deviation of prefill latency
-    "ms_per_prefill_token",   # Latency per processed input token in ms
-    "Prefill_Throughput_tps", # Tokens per second (batch * seq_len / latency)
-    "Strict_VRAM_Cap_MB",     # Configured allocator ceiling (5800 MB)
-    "Within_Allocator_Cap",   # Whether peak allocations stayed under ceiling
+    "Peak_Allocated_MB",     
+    "Peak_Reserved_MB",      
+    "Peak_minus_Weights_MB", 
+    "State_VRAM_MB",          
+    "State_Logical_MB",     
+    "Latency_sec",            
+    "Latency_std_sec",        
+    "Prefill_Throughput_tps",
+    "Strict_VRAM_Cap_MB",     
+    "Within_Allocator_Cap",  
 ]
 N_METRICS = len(CSV_HEADER) - 3
 
