@@ -22,7 +22,7 @@ for tid in ["EleutherAI/pythia-410m", "EleutherAI/gpt-neox-20b"]:
         token_byte_slices = []
         for t in tokens:
             t_str = tok.convert_ids_to_tokens(t)
-            # Map each char in t_str back to its raw byte
+          
             t_bytes = bytes([byte_decoder[c] for c in t_str])
             token_byte_slices.append(t_bytes)
             
