@@ -47,10 +47,7 @@ from benchmark.system_monitor import (
 # ---------------------------------------------------------------------------
 # NOTE: torch.cuda.set_per_process_memory_fraction limits PyTorch's internal
 # caching allocator (c10::cuda::CUDACachingAllocator). It raises a clean OOM
-# if tensor allocations exceed the configured ceiling.
-# It does NOT cap CUDA driver context, non-PyTorch cudaMalloc, or OS memory.
-# See RESEARCH_LIMITATIONS.md §2.4 for full scope discussion.
-# ---------------------------------------------------------------------------
+
 if torch.cuda.is_available():
     enforce_vram_ceiling(STRICT_VRAM_LIMIT_MB)
 
