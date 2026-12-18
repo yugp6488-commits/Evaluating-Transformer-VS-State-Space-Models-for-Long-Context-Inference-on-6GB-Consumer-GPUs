@@ -289,7 +289,6 @@ def verify_pg19_evaluation_path(
 
     chunks_total = chunk_idx
 
-    # Invariant 2 verification: Each target token evaluated exactly once
     sliding_window_passed = True
     for idx in range(1, seq_len):
         eval_count = token_eval_counts[idx]
