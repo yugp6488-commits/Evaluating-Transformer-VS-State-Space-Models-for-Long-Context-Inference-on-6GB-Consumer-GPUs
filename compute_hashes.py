@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 
 target_files = [
-    # Authoritative Single Source of Truth
+ 
     "results/final_experiment/environment_metadata.csv",
     "results/final_experiment/phase1_prefill.csv",
     "results/final_experiment/phase2_decode.csv",
@@ -18,7 +18,7 @@ target_files = [
     "results/final_experiment/phase4_quality_summary.csv",
     "results/final_experiment/phase5_retrieval_trials.csv",
     "results/final_experiment/phase5_retrieval_summary.csv",
-    # Derived Paper Tables
+
     "results/paper_tables/phase1_prefill_table.csv",
     "results/paper_tables/phase2_decode_table.csv",
     "results/paper_tables/phase3_batch_table.csv",
