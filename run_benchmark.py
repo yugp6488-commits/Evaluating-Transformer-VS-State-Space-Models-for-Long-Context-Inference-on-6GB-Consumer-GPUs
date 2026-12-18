@@ -335,7 +335,7 @@ def main():
     pythia_rows = run_model("Pythia-410M", "EleutherAI/pythia-410m", is_mamba=False, seq_lengths=seq_lengths, repeats=repeats)
     all_results.extend(pythia_rows)
 
-    # 2. TEST STATE SPACE MODEL (MAMBA)
+
     if not smoke_test:
         mamba_rows = run_model("Mamba-370M", "state-spaces/mamba-370m", is_mamba=True, seq_lengths=seq_lengths, repeats=repeats)
         all_results.extend(mamba_rows)
