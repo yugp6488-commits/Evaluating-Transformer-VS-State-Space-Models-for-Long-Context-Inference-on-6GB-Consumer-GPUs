@@ -265,11 +265,11 @@ def verify_pg19_evaluation_path(
             abs_idx = begin + rel_idx
             token_context_counts[abs_idx] += 1
 
-        # Scored target tokens: [trg_begin : end)
+       
         for rel_idx in range(trg_offset, end - begin):
             abs_idx = begin + rel_idx
             if abs_idx == 0:
-                # Token 0 is prompt context, un-scored in causal LM
+       
                 token_context_counts[0] += 1
                 continue
 
