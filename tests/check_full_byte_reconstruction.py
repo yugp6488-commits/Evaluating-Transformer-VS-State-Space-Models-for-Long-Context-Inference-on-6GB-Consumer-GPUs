@@ -18,8 +18,7 @@ for tid in ["EleutherAI/pythia-410m", "EleutherAI/gpt-neox-20b"]:
         orig_bytes = text.encode("utf-8")
         enc = tok(text, return_tensors=None)
         tokens = enc["input_ids"]
-        
-        # Reconstruct byte stream token by token
+
         token_byte_slices = []
         for t in tokens:
             t_str = tok.convert_ids_to_tokens(t)
