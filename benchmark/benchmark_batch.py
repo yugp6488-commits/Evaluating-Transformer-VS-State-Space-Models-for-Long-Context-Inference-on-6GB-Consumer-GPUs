@@ -199,7 +199,7 @@ def measure_batch_scaling(
     if torch.cuda.is_available():
         torch.cuda.empty_cache()
 
-    # Pre-flight VRAM guard: weights are already in cur_alloc
+
     if is_mamba:
         est_state = estimate_mamba_state_mb(48, 1024, 16, batch)
     else:
