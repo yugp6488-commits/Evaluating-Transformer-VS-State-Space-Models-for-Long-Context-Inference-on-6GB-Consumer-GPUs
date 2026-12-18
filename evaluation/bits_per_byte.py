@@ -43,7 +43,7 @@ class TokenizerByteMapper:
             from transformers.models.gpt2.tokenization_gpt2 import bytes_to_unicode
             b2u = bytes_to_unicode()
             u2b = {v: k for k, v in b2u.items()}
-            # GPT-NeoX / Pythia multi-space tokens contain literal space characters (ASCII 32)
+         
             u2b[" "] = 32
 
             vocab = self.tokenizer.get_vocab()
@@ -51,14 +51,14 @@ class TokenizerByteMapper:
 
             for tok_str, tok_id in vocab.items():
                 if tok_id in special_ids:
-                    # Special tokens map to their utf-8 string bytes
+                   
                     self.token_to_bytes[tok_id] = tok_str.encode("utf-8")
                     continue
                 try:
                     raw = bytes([u2b[c] for c in tok_str])
                     self.token_to_bytes[tok_id] = raw
                 except KeyError:
-                    # Byte fallback token format (e.g. SentencePiece/LLaMA style <0xAB>)
+                    
                     if tok_str.startswith("<0x") and tok_str.endswith(">") and len(tok_str) == 6:
                         try:
                             byte_val = int(tok_str[3:5], 16)
@@ -67,7 +67,7 @@ class TokenizerByteMapper:
                             self.is_exact = False
                             self.token_to_bytes[tok_id] = None
                     else:
-                        # Cannot reliably map to raw byte stream
+                        
                         self.is_exact = False
                         self.token_to_bytes[tok_id] = None
         except Exception:
