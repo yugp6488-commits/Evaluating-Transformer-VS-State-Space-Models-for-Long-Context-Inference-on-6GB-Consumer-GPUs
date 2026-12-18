@@ -339,14 +339,13 @@ def main():
         mamba_rows = run_model("Mamba-370M", "state-spaces/mamba-370m", is_mamba=True, seq_lengths=seq_lengths, repeats=repeats)
         all_results.extend(mamba_rows)
 
-    # Export results
     phase1_csv = os.path.join(output_dir, "phase1_prefill.csv")
     with open(phase1_csv, mode="w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
         writer.writerow(CSV_HEADER)
         writer.writerows(all_results)
 
-    # Also save hardware_results_validated.csv for backwards compatibility
+
     compat_csv = os.path.join(output_dir, "hardware_results_validated.csv")
     with open(compat_csv, mode="w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
