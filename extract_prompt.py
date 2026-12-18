@@ -8,6 +8,6 @@ with open(transcript_path, "r", encoding="utf-8") as f:
             print("Found user step:", data.get("step_index"))
             content = data.get("content", "")
             with open(r"E:\New\master_prompt.txt", "w", encoding="utf-8") as out:
-                out.write(content)
+                out.write(content)    
             print("Wrote master prompt to E:\\New\\master_prompt.txt, len:", len(content))
    
