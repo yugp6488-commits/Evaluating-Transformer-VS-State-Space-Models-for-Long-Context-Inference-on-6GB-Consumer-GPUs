@@ -12,7 +12,7 @@ print(f"Total tokens: {len(input_ids)}")
 print(f"Total chars: {len(text)}")
 print(f"Total bytes: {len(text.encode('utf-8'))}")
 
-
+   
 char_to_byte = [0] * (len(text) + 1)
 b_idx = 0
 for c_idx, ch in enumerate(text):
