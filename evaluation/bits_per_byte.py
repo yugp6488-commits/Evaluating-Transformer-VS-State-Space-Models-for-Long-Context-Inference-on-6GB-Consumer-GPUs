@@ -259,8 +259,7 @@ def verify_pg19_evaluation_path(
 
         chunks_scored += 1
 
-        # Overlapping context tokens: [begin : trg_begin)
-        # Invariant 2: Must contribute 0 bytes and 0 NLL
+
         for rel_idx in range(0, trg_offset):
             abs_idx = begin + rel_idx
             token_context_counts[abs_idx] += 1
