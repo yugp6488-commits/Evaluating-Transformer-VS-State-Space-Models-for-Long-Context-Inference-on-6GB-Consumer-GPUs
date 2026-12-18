@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+
 """
 compute_hashes.py - Computes SHA256 checksums for authoritative paper data and tables.
 Covers results/final_experiment/ and results/paper_tables/.
